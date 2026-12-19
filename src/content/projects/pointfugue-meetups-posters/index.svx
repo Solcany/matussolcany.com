@@ -11,25 +11,68 @@ is_showcased: true
 is_listed: true
 showcase_column: 0
 showcase_column_position: 2 
-thumbnail_alt: 2 pointfugue posters with blue and red whirlpool elements with bold typeface on black background
+thumbnail_alt: "a close-up of a pointfugue poster, a dense whirlpool of tangled blue and red lines around a dark center with black squares and white bold typography reading: Meet on thursday, on black background"
 ---
 
 <script>
-	import { Figure, Img } from '#lib';
+	import { Figure, Img, Polyptych } from '#lib';
 </script>
 
-<Figure>
-	<Img src="./image/pf1.jpg" alt="2 pointfugue posters. white typography spelling: Point Fugue Meetups, programming and generative art with Clojure and Quil. Black background with a blue and red sprawling centric whirlpool of lines in the center of each poster." />
-</Figure>
+<Polyptych>
+	<Figure>
+		<Img src="./image/pf1a.jpg" alt="a pointfugue poster with red and blue lines bursting radially from a dark center, white typography spelling: Point Fugue Meetups, programming and generative art with Clojure and Quil on black background" />
+	</Figure>
+	<Figure>
+		<Img src="./image/pf3.jpg" alt="a pointfugue poster with blue and red whirlpool elements with bold typeface on black background" />
+	</Figure>
+</Polyptych>
 
 Pointfugue Meetups was a series of weekly coding meetups focused on making generative art with [Quil](http://quil.info/) and [Clojure](https://clojure.org/) that I hosted at Design Academy Eindhoven in 2019. Leading up to the first meetup 5 unique posters were designed in collaboration with [Cinzia Bongino](https://www.cinziabongino.com/).
 
+<Polyptych>
+	<Figure>
+		<Img src="./image/pf2a.jpg" alt="a pointfugue poster with thick blue and red lines swirling into a whirlpool, white typography spelling: Point Fugue Meetups, programming and generative art with Clojure and Quil on black background" />
+	</Figure>
+	<Figure>
+		<Img src="./image/pf2b.jpg" alt="a pointfugue poster with thick blue and red lines shooting out from a dark center, white typography spelling: Point Fugue Meetups, programming and generative art with Clojure and Quil on black background" />
+	</Figure>
+</Polyptych>
+<Polyptych>
+	<Figure>
+		<Img src="./image/wip1a.png" alt="an early work in progress of the pointfugue whirlpool, white and grey wavy lines radiating from a large empty circle on dark grey background" />
+	</Figure>
+	<Figure>
+		<Img src="./image/wip1b.png" alt="a work in progress of the pointfugue whirlpool, tangled blue and red lines bursting from a dark center on black background" />
+	</Figure>
+</Polyptych>
+
 <Figure>
-	<Img src="./image/pf2.jpg" alt="2 pointfugue posters with blue and red whirlpool elements with bold typeface on black background" />
+	<Img src="./image/u1.jpg" alt="a generative drawing of two intertwined spirals, one red and one blue, branching into coral-like tendrils on a dark background" />
 </Figure>
+
 <Figure>
-	<Img src="./image/pf3.jpg" alt="a pointfugue poster with blue and red whirlpool elements with bold typeface on black background" />
+	<Img src="./image/u6.jpg" alt="a generative drawing of white ribbon-like tendrils curling out of three spiral centres on a dark background" />
 </Figure>
+
 <Figure>
-	<Img src="./image/pf4.jpg" alt="3 isolated blue and red whirlpool elements extracted from the pointfugue posters" />
+	<Img src="./image/u7.jpg" alt="a generative drawing of three white spiral forms, from dense and coral-like on the left to thin concentric rings on the right, on a dark background" />
 </Figure>
+
+<Figure>
+	<Img src="./image/gen4.jpg" alt="a generative drawing of a red and white spiral with branching tendrils around a dark centre on a dark background" />
+</Figure>
+
+<Polyptych cols={2}>
+	<Figure>
+		<Img src="./image/u2a.jpg" alt="a generative drawing of white fingerprint-like curved sheets stacked into an oval, pinecone-like form on black background" />
+	</Figure>
+	<Figure>
+		<Img src="./image/u2b.jpg" alt="a generative drawing of white fingerprint-like curved sheets arranged around a hollow vertical spine on black background" />
+	</Figure>
+	<Figure>
+		<Img src="./image/ga1.png" alt="a generative drawing of red and orange speckled curved sheets stacked into an oval form on black background" />
+	</Figure>
+	<Figure>
+		<Img src="./image/ga2.png" alt="a generative drawing of red and orange dotted wavy lines layered into an oval form on black background" />
+	</Figure>
+</Polyptych>

@@ -8,20 +8,25 @@ competencies:
   - graphic design
   - creative coding
   - 3d modelling
-is_showcased: false
+is_showcased: true
 is_listed: true
-showcase_column: 0
-showcase_column_position: 0
-thumbnail_alt: "posters with a dark 3d scanned hand wrapped by a thick pink cable on top of a distorted colorful grid on black background"
+showcase_column: 1
+showcase_column_position: 3
+thumbnail_alt: "a close-up of a halt and catch fire poster with a dark 3d scanned hand wrapped by thick pink and blue cables in front of a dense network of glowing blue and purple dots and lines on black background"
 ---
 
 <script>
-	import { Figure, Img, Caption } from '#lib';
+	import { Figure, Img, Caption, Polyptych } from '#lib';
 </script>
 
-<Figure>
-	<Img src="./image/hacf1.jpg" alt="posters with a dark 3d scanned hand wrapped by a thick pink cable on top of a distorted colorful grid on black background" />
-</Figure>
+<Polyptych>
+	<Figure>
+		<Img src="./image/hacf1a.jpg" alt="a halt and catch fire poster with a dark 3d scanned hand wrapped by a thick pink cable on top of a tangled network of blue and purple lines over a distorted grid, pink bold typography spelling: Halt And Catch Fire on black background" />
+	</Figure>
+	<Figure>
+		<Img src="./image/hacf1b.jpg" alt="a halt and catch fire poster with a dark 3d scanned hand wrapped by a thick pink cable on top of scattered blue and green dashes settling into rows, pink bold typography spelling: Halt And Catch Fire on black background" />
+	</Figure>
+</Polyptych>
 
 I designed these posters as a tribute to my favorite tv show Halt And Catch Fire. The visuals were created with a custom generative system and 3d scanning.
 

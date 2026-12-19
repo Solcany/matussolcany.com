@@ -13,11 +13,11 @@ is_showcased: false
 is_listed: true
 showcase_column: 0
 showcase_column_position: 0
-thumbnail_alt: alt
+thumbnail_alt: a point-cloud style 3d rendering of a person rendered in red with two blue cars in the foreground on solid black background
 ---
 
 <script>
-	import { Figure, Img } from '#lib';
+	import { Figure, Img, Pillarbox, Video } from '#lib';
 </script>
 
 <Figure>
@@ -43,9 +43,29 @@ Script by [Jorim Theuns](https://jtheuns.com/)
 </Figure>
 
 <Figure>
-	<Img src="./image/gs4.jpg" alt="a point-cloud style 3d rendering of person crossing a red line cutting through the middle of the rendering. There's a point-cloud style dutch house behind the person on solid black background" />
+	<Img src="./image/u5.png" alt="a point-cloud style 3d rendering top-down view of a city district, the rendering is overlayed with a grid made of grey lines and scattered red and orange squares on solid black background" />
 </Figure>
 
 <Figure>
 	<Img src="./image/gs3.jpg" alt="a point-cloud style 3d rendering top-down view of a city's architecture, the rendering is overlayed with a grid made of grey lines, the center of the image is overlayd with a semi transparent red square on solid black background" />
+</Figure>
+
+<Figure>
+	<Img src="./image/u4.jpg" alt="a point-cloud style 3d rendering top-down view of a neighbourhood with rows of houses, the center of the image is overlayed with a semi transparent red square framed by thin grey lines on solid black background" />
+</Figure>
+
+<Figure>
+	<Img src="./image/gs4.jpg" alt="a point-cloud style 3d rendering of person crossing a red line cutting through the middle of the rendering. There's a point-cloud style dutch house behind the person on solid black background" />
+</Figure>
+
+<Figure>
+	<Pillarbox>
+		<Video width="600" height="600" aria-label="a point-cloud style 3d animation of a person walking along a brick wall of a dutch house and turning red after crossing a red line on solid black background">
+			<source src="./image/walker.mp4" type="video/mp4" />
+		</Video>
+	</Pillarbox>
+</Figure>
+
+<Figure>
+	<Img src="./image/walkers.jpeg" alt="a point-cloud style 3d rendering of several people walking, rendered in grey on the left and turning red on the right on solid black background" />
 </Figure>

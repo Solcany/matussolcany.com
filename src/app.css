@@ -18,6 +18,7 @@
 
 @custom-variant js (.js &);
 @custom-variant loaded (.js &.loaded);
+@custom-variant dark (&:where(.dark, .dark *));
 
 @theme static {
   --breakpoint-*: initial;
@@ -31,10 +32,10 @@
 
   --color-*: initial;
   --color-ink: #000;
-  --color-paper: #f1f1f1; 
+  --color-paper: #e2e2e2; 
   --color-accent:  #285ff7; 
   --color-muted: #5c5c5c;
-  --color-line: #c5c5c5;
+  --color-line: #979797;
   --color-frame: transparent;
   --color-highlight: #cdd9ff;
   --color-backdrop: #000;
@@ -49,17 +50,19 @@
   --text-nav: 20px;
 
   --leading-body: 1.15;
+
+  --shadow-image: 0 0 6px rgb(0 0 0 / 0.15);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --color-ink: #fff;
-    --color-paper: #0b0b0e; 
-    --color-accent: #285ff7;
-    --color-muted: #d4d4d4;
-    --color-line: #c1c1c1;
-    --color-frame: #272727;
-    --color-highlight: #1c3a8f;
-    --color-backdrop: #0b0b0e;
-  }
+/* not using dark theme at the moment
+:root.dark {
+  --color-ink: #000;
+  --color-paper: #c2c2c2; 
+  --color-accent: #285ff7;
+  --color-muted: #000;
+  --color-line: #c1c1c1;
+  --color-frame: #8D9091;
+  --color-highlight: #1c3a8f;
+  --color-backdrop: #0b0b0e;
 }
+*/

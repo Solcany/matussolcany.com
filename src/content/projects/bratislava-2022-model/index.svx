@@ -7,7 +7,7 @@ categories:
 competencies:
   - graphic design
   - information design
-is_showcased: true
+is_showcased: false
 is_listed: true
 showcase_column: 1
 showcase_column_position: 2 

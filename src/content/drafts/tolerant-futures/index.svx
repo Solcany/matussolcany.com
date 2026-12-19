@@ -1,0 +1,83 @@
+---
+title: Tolerant Futures
+date: 2026-12-18T12:00:00+01:00
+year: 2025
+categories:
+  - interactive
+competencies:
+  - concept
+  - ux design
+  - graphic design
+  - front end development
+is_showcased: true
+is_listed: true
+showcase_column: 1
+showcase_column_position: 2
+description: A digital experience challenging binary views of the Iron Age and Roman past
+thumbnail_alt: "The start screen of Tolerant Futures. A white panel in the top left corner holds the title, two short paragraphs introducing the experience and the research behind it, a Begin experience button and a link to read more about the project. Behind it, soft blurred stripes of yellow, pink, orange and green cross a deep purple background like a woven fabric."
+---
+
+<script>
+	import { Figure, Img } from '#lib';
+</script>
+
+<Figure>
+	<Img src="./image/tf1.jpg" alt="The start screen of Tolerant Futures. A white panel in the top left corner holds the title, two short paragraphs introducing the experience and the research behind it, a Begin experience button and a link to read more about the project. Behind it, soft blurred stripes of yellow, pink, orange and green cross a deep purple background like a woven fabric." />
+</Figure>
+
+[visit the project website](https://www.tolerantfutures.com)
+
+Museums and schools often present the Iron Age and Roman past as a story of opposites, full of exaggerated caricatures. Research suggests that adults later lean on these simplified pictures of the past to justify hostility towards people of different ethnicity, culture or race. Tolerant Futures is a digital experience that challenges these uses of the past and offers a more nuanced take on ancient identities.
+
+The digital experience is part of the research project Co-producing Tolerant Futures through Ancient Identities, led by the University of Edinburgh together with Durham University and nine heritage museums and sites across Britain. It is funded by the [Arts and Humanities Research Council](https://www.ukri.org/councils/ahrc/).
+
+This project is a result of collaboration with [Philo Van Kemenade](https://phivk.com/), Chiara Bonacchi, Richard Hingley, Kate Sharpe and Elisa Broccoli.
+
+<Figure>
+	<Img src="./image/tf2.jpg" alt="Chapter 1: The Here and the Now. A short line of text asks visitors to take a moment to think about themselves in the present, above a white Continue button. The deep purple background is scattered with blurred outlines of rectangles, the shapes of the cards used throughout the experience." />
+</Figure>
+<Figure>
+	<Img src="./image/tf3.jpg" alt="A question at the top asks visitors whether they are near to or far from home. Across the middle runs a wide blurred band fading from blue on the left to yellow on the right, labelled near and far at its ends. Below it waits a dark card with ornamental brackets reading Your home, ready to be dragged onto the spectrum." />
+</Figure>
+<Figure>
+	<Img src="./image/tf4.jpg" alt="The same question, now with the Your home card placed on the yellow side of the band, close to far. The card has taken on the colours of the spot beneath it, and a white Confirm button appears below." />
+</Figure>
+<Figure>
+	<Img src="./image/tf5.jpg" alt="Chapter 2: The Past and the Present. The intro text explains that people use the Iron Age and Roman past to express their views on today's social and political problems, and that in this chapter past and present concepts are paired on spectra reflecting the qualities they are thought to share. A white Continue button sits below, over the purple background with blurred card outlines." />
+</Figure>
+<Figure>
+	<Img src="./image/tf6.jpg" alt="A question asks where to place the Berlin Wall on this spectrum. A wide blurred band runs from light blue, labelled benevolent, to pink, labelled malevolent. A dark card reading the Berlin Wall waits below it." />
+</Figure>
+<Figure>
+	<Img src="./image/tf6b.jpg" alt="The Berlin Wall card placed just right of the middle of the band, leaning towards malevolent and tinted pink and blue by the spectrum beneath it. A white Confirm button sits below." />
+</Figure>
+<Figure>
+	<Img src="./image/tf6c.jpg" alt="The Berlin Wall card stays on the band while the question changes. The text explains that the Berlin Wall is often associated with Hadrian's Wall and asks where that card belongs. A dark Hadrian's Wall card waits below, with a small link for visitors not familiar with Hadrian's Wall." />
+</Figure>
+<Figure>
+	<Img src="./image/tf6d.jpg" alt="The Hadrian's Wall card placed on the band, overlapping the Berlin Wall card just to its left, both close to the middle of the benevolent to malevolent spectrum. A Confirm button and the link for visitors not familiar with Hadrian's Wall sit below." />
+</Figure>
+<Figure>
+	<Img src="./image/tf8.jpg" alt="Chapter 3: The Self and the Other. The intro text explains that the same metaphor from the past is often used to argue both sides of a debate, and that this chapter pairs the visitor with a prior visitor. Below it, a dark silhouette of a head sits above a white Reveal the Other button." />
+</Figure>
+<Figure>
+	<Img src="./image/tf9.jpg" alt="The answers of the other visitor from the first chapter, shown as rounded markers on three gradient bars: young to old, near to far, and past-oriented to future-oriented. Their markers sit towards young, in the middle between near and far, and at the very end of future-oriented. A Continue button sits below." />
+</Figure>
+<Figure>
+	<Img src="./image/tf10.jpg" alt="A question asks where to place the Fall of the Roman Empire on this spectrum. A wide blurred band fades from violet, labelled moving, to turquoise, labelled fixed, with a dark card reading the Fall of the Roman Empire waiting below." />
+</Figure>
+<Figure>
+	<Img src="./image/tf11.jpg" alt="Two Fall of the Roman Empire cards on the moving to fixed band. The first, labelled your choice, sits towards moving. The second, labelled your guess, sits closer to the middle, where the visitor thinks the other visitor placed it. A Confirm your guess button sits below." />
+</Figure>
+<Figure>
+	<Img src="./image/tf12.jpg" alt="The answer is revealed with the words: not quite. A third card, labelled the other's choice, appears almost on top of the visitor's own choice towards moving, away from the guess. A See their reasoning button and a small Skip link sit below." />
+</Figure>
+<Figure>
+	<Img src="./image/tf13.jpg" alt="Chapter 4: The Future and You. The intro text recalls the journey through past and present, self and other, and asks where the visitor will go from here. A white Continue button sits below, over the purple background with blurred card outlines." />
+</Figure>
+<Figure>
+	<Img src="./image/tf14.jpg" alt="A question invites the visitor to pause and consider how a tolerant future would look for them. Below it, a soft white text field begins the sentence: For me, a tolerant future would be, with a submit button inside and a Skip link underneath. Blurred stripes in rainbow colours frame the screen on both sides." />
+</Figure>
+<Figure>
+	<Img src="./image/tf15.jpg" alt="The closing screen thanks the visitor for participating and wishes them a bright and tolerant future, above a Back to start button and a link to read more about the project. Blurred vertical stripes in every colour of the rainbow frame the purple background." />
+</Figure>

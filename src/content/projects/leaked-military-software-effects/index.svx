@@ -12,7 +12,7 @@ is_showcased: false
 is_listed: true
 showcase_column: 0
 showcase_column_position: 0
-thumbnail_alt: a mostly black and white map resembling a flow chart showing relationships of governments and the software weapons they produced and were leaked
+thumbnail_alt: "a close-up of the leaked software map showing two NSA leaks from April 2017, grids of exploit names like ETERNALBLUE and DOUBLEPULSAR with the systems they affect and red labels marking leaked executables, on light grey background"
 ---
 
 <script>
@@ -20,7 +20,7 @@ thumbnail_alt: a mostly black and white map resembling a flow chart showing rela
 </script>
 
 <Figure>
-	<Img src="./image/leaks1.jpg" alt="a mostly black and white map resembling a flow chart showing relationships of governments and the software weapons they produced and were leaked" />
+	<Img src="./image/leaks-map.png" pannable alt="a mostly black and white map resembling a flow chart showing relationships of governments and the software weapons they produced and were leaked" />
 </Figure>
 
 In 2010 a software weapon known as [Stuxnet](https://en.wikipedia.org/wiki/Stuxnet) was developed in collaboration between the [USA and Israel](https://arstechnica.com/tech-policy/2012/06/confirmed-us-israel-created-stuxnet-lost-control-of-it/). The weapon temporarily halted uranium enrichment process in the iranian nuclear Natanz facility by damaging the enrichment centrifuges. This event marked the beginning of government funded large scale development of software weapons.

@@ -9,7 +9,7 @@ if (dialog && figure && image && caption) {
 		if (!(event.target instanceof Element)) return;
 
 		const source = event.target.closest<HTMLImageElement>('img[data-lightbox]');
-		if (!source) return;
+		if (!source || source.dataset.lightbox === 'pan') return;
 
 		const desktop = getComputedStyle(document.documentElement).getPropertyValue('--breakpoint-lg');
 		if (!matchMedia(`(min-width: ${desktop})`).matches) return;

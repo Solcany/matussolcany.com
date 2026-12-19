@@ -17,7 +17,7 @@ thumbnail_alt: "a grid of generated flowers in flat illustration style, all colo
 ---
 
 <script>
-	import { Figure, Img, Caption, Diptych } from '#lib';
+	import { Figure, Img, Caption, Polyptych } from '#lib';
 </script>
 
 <Figure>
@@ -28,7 +28,7 @@ Bloom makes the online library of Goethe Institut visible in the space of their 
 
 This project is a result of collaboration with [Lucia Dubačová](https://medium.com/@dubacova.lucia) and [Philo Van Kemenade](https://phivk.com/).
 
-<Diptych>
+<Polyptych>
 	<Figure>
 		<Img src="./image/bloom2a.jpg" alt="A graph showing the relationship between the amount of stamen and petals with photos of real flowers" />
 		<Caption>Mapping of the relationship between amount of stamen (reproductive organ) and petals was important initial step that provided us with inspiration for the rules of growth of parametric flowers</Caption>
@@ -37,7 +37,7 @@ This project is a result of collaboration with [Lucia Dubačová](https://medium
 		<Img src="./image/bloom2b.jpg" alt="A graph with illustrations of generated flowers inspired by the flowers in the first graph" />
 		<Caption>The findings were translated into virtual flower concepts</Caption>
 	</Figure>
-</Diptych>
+</Polyptych>
 
 <Figure>
 	<Img src="./image/bloom3.jpg" alt="grayscale illustrations of some imagined flowers" />

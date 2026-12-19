@@ -16,7 +16,7 @@ thumbnail_alt: A screenshot of Klima app with a matched painting, the current we
 ---
 
 <script>
-	import { Figure, Img, Caption, Diptych } from '#lib';
+	import { Figure, Img, Caption, Polyptych } from '#lib';
 </script>
 
 <Figure>
@@ -29,7 +29,7 @@ After an artwork-weather match is found, the user is asked to vote weather the a
 
 Klima won prize for the best prototype at 2016 Slovak National Gallery Art and Data hackathon and is a result of collaboration between Aleksey, Stefan and myself.
 
-<Diptych>
+<Polyptych>
 	<Figure>
 		<Img src="./image/klima2a.jpg" alt="a screenshot of the app with a hand dragging the weather tag towards the painting" />
 		<Caption>A reinforcing vote</Caption>
@@ -37,9 +37,9 @@ Klima won prize for the best prototype at 2016 Slovak National Gallery Art and D
 	<Figure>
 		<Img src="./image/klima2b.jpg" alt="a screenshot of the app showing a graphical bar above the painting reading: Thank you for consolidating this weather-artwork relationship" />
 	</Figure>
-</Diptych>
+</Polyptych>
 
-<Diptych>
+<Polyptych>
 	<Figure>
 		<Img src="./image/klima3a.jpg" alt="a screenshot of the app with a hand dragging the weather tag away from the painting" />
 		<Caption>A weakening vote</Caption>
@@ -47,7 +47,7 @@ Klima won prize for the best prototype at 2016 Slovak National Gallery Art and D
 	<Figure>
 		<Img src="./image/klima3b.jpg" alt="a screenshot of the app showing a graphical bar above the painting reading: Thank you for improving this weather-artwork relationship" />
 	</Figure>
-</Diptych>
+</Polyptych>
 
 <Figure>
 	<Img src="./image/klima4.jpg" alt="3 people sitting around a table in a restaurant where the hackathon took place" />

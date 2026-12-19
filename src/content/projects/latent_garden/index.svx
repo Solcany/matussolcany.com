@@ -31,6 +31,12 @@ Latent Garden was an artistic data exploration project. The goal of the project 
 This project is made possible with the generous support of [Creative Industries Fund NL](https://stimuleringsfonds.nl/en/).
 
 <Figure>
+	<Video aria-label="a screen recording of an interface where generated portraits are arranged into winding paths in a starry black space, with generate and combine buttons in the corner">
+		<source src="./video/latent_garden_demo_v1.mp4" type="video/mp4" />
+	</Video>
+</Figure>
+
+<Figure>
 	<Video poster="./video/vectors_output.jpg" aria-label="a rotating 3d cloud of tiny painted portraits on black background">
 		<source src="./video/vectors_output.mp4" type="video/mp4" />
 	</Video>
@@ -42,4 +48,28 @@ This project is made possible with the generous support of [Creative Industries 
 		<source src="./video/imgs_output.mp4" type="video/mp4" />
 	</Video>
 	<Caption>Clustering by visual similarity</Caption>
+</Figure>
+
+<Figure>
+	<Video aria-label="a screen recording of a 3d wireframe gallery with a long row of generated portraits hung along its walls on olive green background">
+		<source src="./video/gallery_demo1.mp4" type="video/mp4" />
+	</Video>
+</Figure>
+
+<Figure>
+	<Video aria-label="a screen recording of a multi-storey 3d wireframe gallery with rows of generated portraits on each floor on olive green background">
+		<source src="./video/gallery_demo2.mp4" type="video/mp4" />
+	</Video>
+</Figure>
+
+<Figure>
+	<Video aria-label="an animation of a black square with a grid of nine glitchy white tiles over fuzzy white clusters on black background">
+		<source src="./video/d1.mp4" type="video/mp4" />
+	</Video>
+</Figure>
+
+<Figure>
+	<Video aria-label="an animation of a black square with a grid of glitchy white tiles changing in number and pattern over fuzzy white clusters on black background">
+		<source src="./video/d2.mp4" type="video/mp4" />
+	</Video>
 </Figure>
