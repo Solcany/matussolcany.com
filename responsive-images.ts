@@ -2,7 +2,7 @@ import sharp from 'sharp';
 import type { Plugin } from 'vite';
 
 const QUERY = '?responsive';
-const STEPS = [480, 768, 1080, 1366, 1600];
+const STEPS = [480, 768, 1080, 1366, 1600, 2048, 2560];
 
 export function responsiveImages(): Plugin {
 	return {

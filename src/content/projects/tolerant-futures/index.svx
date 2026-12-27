@@ -29,7 +29,7 @@ thumbnail_alt: "The start screen of Tolerant Futures. A white panel in the top l
 
 Museums and schools in Britain often present the country's Iron Age and Roman past as a story of opposites, full of exaggerated caricatures. Research suggests that adults later lean on these simplified pictures to justify hostility towards people of a different ethnicity, culture or race. Tolerant Futures is a digital experience that challenges these uses of the past and offers a more nuanced take on ancient identities.
 
-The digital experience is part of the research project Co-producing Tolerant Futures through Ancient Identities, led by the University of Edinburgh together with Durham University and nine heritage museums and sites across Britain. This project is a result of collaboration with [Philo Van Kemenade](https://phivk.com/), Chiara Bonacchi, Richard Hingley, Kate Sharpe and Elisa Broccoli. From June 2022 to May 2023, the work was shown on iPads in the Roman galleries of three museums: Tullie House in Carlisle, the Great North Museum: Hancock in Newcastle and The Hunterian in Glasgow.
+The digital experience is part of the research project Co-producing Tolerant Futures through Ancient Identities, led by the University of Edinburgh together with Durham University and nine heritage museums and sites across Britain. This project is a result of collaboration with [Philo Van Kemenade](https://phivk.com/), Chiara Bonacchi, Richard Hingley, Kate Sharpe and Elisa Broccoli. From June 2022 to May 2023, the work was shown on iPads in the Roman galleries of Tullie House in Carlisle, the Great North Museum: Hancock in Newcastle and The Hunterian in Glasgow.
 
 The experience opens with the visitor's own life. Home, age and outlook on time each appear as a card, to be placed on a spectrum between two opposites. Near and far, young and old, past and future.
 
@@ -79,7 +79,7 @@ The third chapter pairs each visitor with an earlier one, known only through the
 	<Img src="./image/tf12.jpg" alt="The answer is revealed with the words: not quite. A third card, labelled the other's choice, appears almost on top of the visitor's own choice towards moving, away from the guess. A See their reasoning button and a small Skip link sit below." />
 </Figure>
 
-The final chapter consists of a single unfinished sentence: "For me, a tolerant future would be…"
+The final chapter is a single unfinished sentence, "For me, a tolerant future would be…"
 <Figure>
 	<Img src="./image/tf13.jpg" alt="Chapter 4: The Future and You. The intro text recalls the journey through past and present, self and other, and asks where the visitor will go from here. A white Continue button sits below, over the purple background with blurred card outlines." />
 </Figure>

@@ -10,78 +10,98 @@ is_showcased: true
 is_listed: true
 showcase_column: 0
 showcase_column_position: 0
-description: Exploring the imagination space of image generating neural networks.
-thumbnail_alt: a cloud of tiny generated photorealistic portraits connected with green lines on black background
+description: Exploring the imagination space of image-generating neural networks
+thumbnail_alt: "Generated portraits of people who do not exist, strung along winding paths that branch out from a dense centre like the arms of a starfish. Dashed green arrows run along each path from one portrait to the next, on a black background scattered with small white dots like stars."
 ---
 
 <script>
-	import { Figure, Caption, Video } from '#lib';
+	import { Figure, Caption, Img, Video } from '#lib';
 </script>
 
 <Figure>
-	<Video aria-label="a screen recording of an interface where generated portraits are arranged into winding paths in a starry black space, with generate and combine buttons in the corner">
+	<Video aria-label="A screen recording of the last prototype. Small painted portraits hang in a black space scattered with white dots like stars, lined up in winding paths. The view moves along one of the paths as new portraits appear in between, each a little different from its neighbour, and one is outlined in red. Generate and Combine buttons sit in the bottom left corner.">
 		<source src="./video/latent_garden_demo_v1.mp4" type="video/mp4" />
 	</Video>
 </Figure>
 
 [visit the project website](https://latentgarden.matussolcany.com)
 
-Latent Garden was an artistic data exploration project. The goal of the project is to develop intuitive ways to navigate latent spaces in the context of generative neural networks. 
+Generative neural networks learn from a set of existing images and can then produce an endless variety of new ones, such as portraits of people who do not exist. Everything a network learns is stored in its latent space. This is the space of all the images it could make, where every image has its own position. It is shaped by the training images, so every network's latent space is different. Latent Garden is a series of prototype interfaces for exploring these spaces intuitively.
 
-This project is made possible with the support of [Creative Industries Fund NL](https://stimuleringsfonds.nl/en/).
+The project ran from November 2021 to March 2023 and was made possible with the support of [Creative Industries Fund NL](https://stimuleringsfonds.nl/en/).
 
 ## Dungeon GAN
 
-This projec started from the prior experiment where I trained an image generating model on images of video game dungeon layouts in an attempt to create a parametric versions of the dungeons/create new dungeon layouts for a video game, infintie dungeons, This lead to create an arrays/grid not common dungeons or how caves would be. The goal was to figure out if a GAN could create a latent space of dungeon layouts. More than viable layouts, this experiment result in more interesting visuals than actually viable dungeon layouts.
+The project grew out of an earlier experiment with a generative adversarial network (GAN) trained on layouts of video game dungeons. To see if the GAN could produce some degree of  level design. The results were not useful for game design, however the latent space of this GAN was. Walking through the space, one layout changes into another, the walk became a level of its own sort.
 
 <Figure>
-	<Video aria-label="an animation of a black square with a grid of nine glitchy white tiles over fuzzy white clusters on black background">
+	<Img src="./image/train-grid.png" alt="A grid of eight black and white video game dungeon layouts from the training set, on a black background. They range from dense mazes of small rooms to open, blobby caves, diagonal corridors, symmetric halls and scattered fragments." />
+	<Caption>A sample of Dungeon GAN's training set</Caption>
+</Figure>
+
+<Figure>
+	<Video aria-label="A grid of nine generated dungeon layouts in a black square, blotchy white shapes of rooms and walls that flicker slightly as the animation loops. Around the square, soft white tufts like dandelion seeds float on a black background.">
 		<source src="./video/d1.mp4" type="video/mp4" />
 	</Video>
-  <Caption>Images of generated layouts</Caption>
+	<Caption>Latent space dungeons</Caption>
 </Figure>
 
 <Figure>
-	<Video aria-label="an animation of a black square with a grid of glitchy white tiles changing in number and pattern over fuzzy white clusters on black background">
+	<Video aria-label="A grid of 25 generated dungeon layouts in a black square, changing from one training step to the next. The layouts shift between rough white blobs and clearer rooms, walls and grids. Around the square, soft white tufts float on a black background.">
 		<source src="./video/d2.mp4" type="video/mp4" />
 	</Video>
-  <Caption> Images of suceeding training steps of Dungeon GAN </Caption>
+	<Caption>Evolution of latent space dungeons during training</Caption>
+</Figure>
+
+## Latent Garden
+
+The walk through the dungeons had no map. There was no way to tell where a path would lead. The next step was to draw one. At first it was only points, each marking a position where an image could be generated. Then the points were replaced with images, this time from a network trained on painted portraits. The portraits were arranged in two ways. One map placed them by their position in the latent space, the other by how similar they looked. The two maps did not match. Neighbours in the latent space could look nothing alike. Part of the mismatch may come from the maps themselves. To draw the latent space in 3D, its many dimensions were reduced to three with UMAP. UMAP keeps some neighbourhoods together, but stretches and squeezes the distances between them. Points that sit side by side on the map are not always close in the latent space.
+
+<Figure>
+	<Video aria-label="A round cloud of thousands of tiny white points slowly rotating on a black background, denser towards the middle. Each point is a position in the latent space where an image could be generated.">
+		<source src="./video/gauss_sample.mp4" type="video/mp4" />
+	</Video>
+	<Caption>A sample of the latent space, each point a possible image</Caption>
 </Figure>
 
 <Figure>
-	<Video poster="./video/latent_walker.jpg" aria-label="a screen recording of first person walk through a generated gallery of synthetic portrait paintings">
+	<Video poster="./video/vectors_output.jpg" aria-label="A rotating, round cloud of hundreds of tiny painted portraits on a black background, arranged by their positions in the latent space. Faces of every tone and style sit side by side, with no visible order.">
+		<source src="./video/vectors_output.mp4" type="video/mp4" />
+	</Video>
+	<Caption>Arranged by position in the latent space</Caption>
+</Figure>
+
+<Figure>
+	<Video poster="./video/imgs_output.jpg" aria-label="The same portraits rotating in 3D, now arranged by how similar they look. They form an uneven, stretched shape instead of a round cloud, with pale sketches gathered at one end and darker oil paintings at the other.">
+		<source src="./video/imgs_output.mp4" type="video/mp4" />
+	</Video>
+	<Caption>Arranged by visual similarity</Caption>
+</Figure>
+
+The next prototypes were explored in first person. In the gallery, each room held a sample of the latent space, and the building grew as more images were generated. Portraits became harder to recognise further from the centre. Over time, the changing architecture became more interesting than the images themselves.
+
+<Figure>
+	<Video poster="./video/latent_walker.jpg" aria-label="A first-person walk through the gallery prototype. Huge generated portraits fill the walls, close enough to show the painted texture of the faces, while grey walls slide past against an olive green background with scattered white dots.">
 		<source src="./video/latent_walker.mp4" type="video/mp4" />
 	</Video>
 </Figure>
 
-
-
-
-
 <Figure>
-	<Video poster="./video/vectors_output.jpg" aria-label="a rotating 3d cloud of tiny painted portraits on black background">
-		<source src="./video/vectors_output.mp4" type="video/mp4" />
-	</Video>
-	<Caption>Clustering by latent points similarity</Caption>
-</Figure>
-
-<Figure>
-	<Video poster="./video/imgs_output.jpg" aria-label="a rotating 3d cloud of tiny painted portraits on black background">
-		<source src="./video/imgs_output.mp4" type="video/mp4" />
-	</Video>
-	<Caption>Clustering by visual similarity</Caption>
-</Figure>
-
-<Figure>
-	<Video aria-label="a screen recording of a 3d wireframe gallery with a long row of generated portraits hung along its walls on olive green background">
+	<Video aria-label="A screen recording of a 3D wireframe gallery on an olive green background. A long row of blurry generated images, red, green and orange blobs and shapes, hangs above a grey floor, and the camera moves in until the images fill the view.">
 		<source src="./video/gallery_demo1.mp4" type="video/mp4" />
 	</Video>
 </Figure>
 
 <Figure>
-	<Video aria-label="a screen recording of a multi-storey 3d wireframe gallery with rows of generated portraits on each floor on olive green background">
+	<Video aria-label="The gallery grown into several floors, each a grey slab with its own row of blurry generated images, outlined in thin white wireframe lines on an olive green background. The camera moves between the floors and along one of the rows.">
 		<source src="./video/gallery_demo2.mp4" type="video/mp4" />
 	</Video>
 </Figure>
 
+The last prototype was the closest to a tool. It started from a sample of portraits and generated new ones in between, forming winding paths through the space.
 
+<Figure>
+	<Video aria-label="A screen recording of the last prototype. Small painted portraits hang in a black space scattered with white dots like stars, lined up in winding paths. The view moves along one of the paths as new portraits appear in between, each a little different from its neighbour, and one is outlined in red. Generate and Combine buttons sit in the bottom left corner.">
+		<source src="./video/latent_garden_demo_v1.mp4" type="video/mp4" />
+	</Video>
+</Figure>
