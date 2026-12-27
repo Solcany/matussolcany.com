@@ -1,7 +1,7 @@
 ---
 title: Amsterdam Time Machine Data Index
 date: 2026-12-19T12:00:00+01:00
-year: 2025
+year: 2026
 categories:
   - interactive
 competencies:
@@ -11,35 +11,41 @@ is_showcased: true
 is_listed: true
 showcase_column: 1
 showcase_column_position: 0
-description: A map of what historical data exists about Amsterdam, and where it is missing
+description: The presence and absence of historical data about Amsterdam, on a map
 thumbnail_alt: "A close-up map of central Amsterdam in pale beige with light-blue water, almost entirely covered by a grid of small blue squares. The darker the square, the more historical records it holds, with the darkest ones in the historic centre and along the waterfront. A row of word buttons at the top spells out the current view, and a timeline from 1500 to now runs along the bottom. Each square stands for an area of about 130 by 130 metres. Hovering over a square west of the centre outlines it in orange and shows a small label with its 246 features."
 ---
 
 <script>
-	import { Figure, Img } from '#lib';
+	import { Figure, Img, Caption } from '#lib';
 </script>
 
 <Figure>
-	<Img src="./image/map.jpg" alt="A close-up map of central Amsterdam in pale beige with light-blue water, almost entirely covered by a grid of small blue squares. The darker the square, the more historical records it holds, with the darkest ones in the historic centre and along the waterfront. A row of word buttons at the top spells out the current view, and a timeline from 1500 to now runs along the bottom. Each square stands for an area of about 130 by 130 metres. Hovering over a square west of the centre outlines it in orange and shows a small label with its 246 features." />
+	<Img src="./image/map.jpg" alt="A wide map of Amsterdam in pale beige and light-blue water, almost entirely covered by a grid of small blue squares. The squares are densest and darkest in the city centre and along the main streets, and fade out towards the edges, with gaps where there is nothing. A row of word buttons runs across the top, and a thin timeline with year labels from 1500 to now runs along the bottom. Each square is a tile of the city, and the deeper its blue, the more records it holds." />
 </Figure>
 
 [visit the Data Index](https://data.amsterdamtimemachine.nl/?lang=en)
 
-The Amsterdam Time Machine Data Index is a map based entry point to historical data about Amsterdam. It brings together around 400,000 items from the city's heritage collections, such as the image bank of the Amsterdam City Archives, Delpher newspapers, Joods Monument, Cinema Context and the Amsterdam Diaries Time Machine. Instead of curated stories, the index shows what data exists about a place and time, and just as importantly, where it is missing. Every item links back to its original record at the source.
+Historical sources about Amsterdam are spread across many archives and databases. Each has its own interface, and most expect researchers to already know what they are looking for. The Amsterdam Time Machine Data Index brings around 400,000 items together on one map, from city and national collections including the Amsterdam City Archives, Delpher newspapers, Joods Monument, Cinema Context and the Amsterdam Diaries Time Machine. Every item links back to its original record.
 
-We divided the city into a grid of tiles that form a heat map of data density, paired with a timeline running from 1500 to the present. Researchers can select tiles, search by historical place names and spellings, house numbers or keywords, and narrow the results by data type, dataset, scale or by experimental topics assigned by machine learning. The gaps and dense spots on the map invite a critical reading of how collections were built and digitised.
+The map shows both the presence and absence of data. The city is divided into a grid of tiles that form a heat map of data density, paired with a timeline from 1500 to the present. Empty tiles raise the question of why some neighbourhoods are documented in detail and others hardly at all.
 
-The project was created as my employment work at [UvA Humanities Labs](https://aihr.uva.nl/humanities-labs/humanities-labs.html) in collaboration with the [CREATE Lab](https://www.create.humanities.uva.nl/). We developed the viewer in close collaboration with Ivan Kisjes (1976–2025) of the Amsterdam Time Machine, with Stijn van Hannen building the AI classification pipeline and Berit Janssen and Leon van Wissen connecting further data sources.
+To enter the index, every item needs a place and a date, but the precision of both varies widely. A photograph may belong to a single address or to a whole neighbourhood, an event may last one day and a diary may span twenty years. The grid and timeline bring them all into one view: an item at an address fills one tile, while an item about a neighbourhood fills every tile it covers. Tiles can be searched by historical place names, addresses or keywords, and filtered by data type, source, scale or experimental topics assigned by machine learning.
+
+I made this as part of my job at [UvA Humanities Labs](https://aihr.uva.nl/humanities-labs/humanities-labs.html), together with the [CREATE Lab](https://www.create.humanities.uva.nl/). Visit the [About page](https://data.amsterdamtimemachine.nl/about?lang=en) for complete credits.
 
 <Figure>
-	<Img src="./image/selection.jpg" alt="A three-part screen: a filter panel with checkboxes for content type, dataset and scale on the left, a narrow strip of blue map tiles with one selected tile in the middle, and a grid of result cards on the right. The selected tile around Vondelpark holds 267 records, among them a drawing of the park, a watercolour and entries from a 1944 diary, a family announcement from a newspaper and a photograph of a relay race. Each card shows its source, date, title and topic labels." />
+	<Img src="./image/selection.jpg" alt="A three-part screen: a filter panel with checkboxes on the left, a narrow strip of blue map tiles in the middle with one tile outlined in orange, and a large panel of cards in three columns on the right. The cards mix old drawings, a colourful watercolour of a garden, black-and-white photographs and short text excerpts. They are the 267 records for the selected tile in the Vondelpark: among them a Beeldbank drawing of the park, two 1944 diary entries by Toby Vos, one illustrated with the rose garden, and a 1931 photograph of a relay race." />
+	<Caption>An example of the data display</Caption>
 </Figure>
 <Figure>
-	<Img src="./image/place.jpg" alt="A search for de Plaetse, the old name of Dam square, highlights a cluster of tiles outlined in orange on the map. The results panel lists 219 images from the city archives, mostly 17th century engravings of the square, the city hall, the exchange and the Rokin. The timeline below turns orange for the selected tiles, with records from the 1600s onwards." />
+	<Img src="./image/place.jpg" alt="A dashed orange outline circles the search box and the tag below it, where a search starts. The same three-part screen. In the middle, an L-shaped group of blue tiles is outlined in thick orange, and the timeline along the bottom has turned orange. The cards on the right are almost all detailed black-and-white engravings of grand buildings and busy squares. The place is the Dam, found by its old name “de Plaetse”, which the filter panel shows as “Tiles of de Plaetse (now Dam)”. The 219 results are Beeldbank prints, mostly 17th-century views of the Dam, the town hall and the exchange." />
+	<Caption>Searching by place name</Caption>
 </Figure>
 <Figure>
-	<Img src="./image/text-search.jpg" alt="A keyword search for tram narrows a tile on the Rokin down to six results. The cards show black and white photographs of trams on the Rokin and Damrak from the 1930s and a fragment from a wartime diary, with every occurrence of the word tram highlighted in blue." />
+	<Img src="./image/text-search.jpg" alt="A dashed orange outline circles the search box and the tag below it, where a search starts. The keyword “tram” sits as a tag in the filter panel on the left, and the map in the middle has thinned out to a few blue tiles, one of them outlined in orange near the Rokin. On the right are black-and-white photographs of trams on the Rokin and the Damrak from the 1930s and a 1944 diary excerpt by Celina Veffer, with every occurrence of “tram” highlighted. The counts in the filters show where the word occurs: in Beeldbank images, Delpher newspaper texts and diary stories." />
+	<Caption>Searching by keyword</Caption>
 </Figure>
 <Figure>
-	<Img src="./image/tags.jpg" alt="The topics filter in the left panel, with Animals ticked among topics such as Architectural drawings, Bridges and canals, Buildings and Interiors. The results from a tile at Plantage Kerklaan, home of the Artis zoo, show photographs from 1938 of a deer, a goat, storks and a bison, along with an old drawing, each labelled with topics like Animals and Parks and greenery." />
+	<Img src="./image/tags.jpg" alt="A dashed orange outline circles the ticked topic. The filter panel on the left shows a long list of topics with checkboxes, of which only “Animals” is ticked. On the right are cards with black-and-white photographs of animals: a deer, a goat, a bison, storks in a meadow and penguins at a pool, each card tagged with small labels underneath. They are 1938 photographs from Artis zoo, from the tile around the zoo. Each topic in the list is followed by its number of results." />
+	<Caption>Filtering by topic</Caption>
 </Figure>

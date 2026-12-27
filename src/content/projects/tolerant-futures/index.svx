@@ -13,7 +13,7 @@ is_showcased: true
 is_listed: true
 showcase_column: 1
 showcase_column_position: 2
-description: A digital experience challenging binary views of the Iron Age and Roman past
+description: An experience challenging binary views of the Iron Age and Roman past in Britain
 thumbnail_alt: "The start screen of Tolerant Futures. A white panel in the top left corner holds the title, two short paragraphs introducing the experience and the research behind it, a Begin experience button and a link to read more about the project. Behind it, soft blurred stripes of yellow, pink, orange and green cross a deep purple background like a woven fabric."
 ---
 
@@ -25,13 +25,13 @@ thumbnail_alt: "The start screen of Tolerant Futures. A white panel in the top l
 	<Img src="./image/tf1.jpg" alt="The start screen of Tolerant Futures. A white panel in the top left corner holds the title, two short paragraphs introducing the experience and the research behind it, a Begin experience button and a link to read more about the project. Behind it, soft blurred stripes of yellow, pink, orange and green cross a deep purple background like a woven fabric." />
 </Figure>
 
-[visit the project website](https://www.tolerantfutures.com)
+[visit the project](https://www.tolerantfutures.com)
 
-Museums and schools often present the Iron Age and Roman past as a story of opposites, full of exaggerated caricatures. Research suggests that adults later lean on these simplified pictures of the past to justify hostility towards people of different ethnicity, culture or race. Tolerant Futures is a digital experience that challenges these uses of the past and offers a more nuanced take on ancient identities.
+Museums and schools in Britain often present the country's Iron Age and Roman past as a story of opposites, full of exaggerated caricatures. Research suggests that adults later lean on these simplified pictures to justify hostility towards people of a different ethnicity, culture or race. Tolerant Futures is a digital experience that challenges these uses of the past and offers a more nuanced take on ancient identities.
 
-The digital experience is part of the research project Co-producing Tolerant Futures through Ancient Identities, led by the University of Edinburgh together with Durham University and nine heritage museums and sites across Britain. It is funded by the [Arts and Humanities Research Council](https://www.ukri.org/councils/ahrc/).
+The digital experience is part of the research project Co-producing Tolerant Futures through Ancient Identities, led by the University of Edinburgh together with Durham University and nine heritage museums and sites across Britain. This project is a result of collaboration with [Philo Van Kemenade](https://phivk.com/), Chiara Bonacchi, Richard Hingley, Kate Sharpe and Elisa Broccoli. From June 2022 to May 2023, the work was shown on iPads in the Roman galleries of three museums: Tullie House in Carlisle, the Great North Museum: Hancock in Newcastle and The Hunterian in Glasgow.
 
-This project is a result of collaboration with [Philo Van Kemenade](https://phivk.com/), Chiara Bonacchi, Richard Hingley, Kate Sharpe and Elisa Broccoli.
+The experience opens with the visitor's own life. Home, age and outlook on time each appear as a card, to be placed on a spectrum between two opposites. Near and far, young and old, past and future.
 
 <Figure>
 	<Img src="./image/tf2.jpg" alt="Chapter 1: The Here and the Now. A short line of text asks visitors to take a moment to think about themselves in the present, above a white Continue button. The deep purple background is scattered with blurred outlines of rectangles, the shapes of the cards used throughout the experience." />
@@ -45,6 +45,9 @@ This project is a result of collaboration with [Philo Van Kemenade](https://phiv
 <Figure>
 	<Img src="./image/tf5.jpg" alt="Chapter 2: The Past and the Present. The intro text explains that people use the Iron Age and Roman past to express their views on today's social and political problems, and that in this chapter past and present concepts are paired on spectra reflecting the qualities they are thought to share. A white Continue button sits below, over the purple background with blurred card outlines." />
 </Figure>
+
+The second chapter moves from the personal to the historical. Cards are drawn from a larger set. They range from ancient history to present-day politics. They often come in related pairs, the Berlin Wall, for example, is followed by Hadrian's Wall. The cards show how the ancient past is used to speak about the present.
+
 <Figure>
 	<Img src="./image/tf6.jpg" alt="A question asks where to place the Berlin Wall on this spectrum. A wide blurred band runs from light blue, labelled benevolent, to pink, labelled malevolent. A dark card reading the Berlin Wall waits below it." />
 </Figure>
@@ -57,6 +60,9 @@ This project is a result of collaboration with [Philo Van Kemenade](https://phiv
 <Figure>
 	<Img src="./image/tf6d.jpg" alt="The Hadrian's Wall card placed on the band, overlapping the Berlin Wall card just to its left, both close to the middle of the benevolent to malevolent spectrum. A Confirm button and the link for visitors not familiar with Hadrian's Wall sit below." />
 </Figure>
+
+The third chapter pairs each visitor with an earlier one, known only through their answers about home, age and time. From this personal history, the visitor guesses where the other placed a card, such as the fall of the Roman Empire. The other's choice is then revealed, along with their reasoning.
+
 <Figure>
 	<Img src="./image/tf8.jpg" alt="Chapter 3: The Self and the Other. The intro text explains that the same metaphor from the past is often used to argue both sides of a debate, and that this chapter pairs the visitor with a prior visitor. Below it, a dark silhouette of a head sits above a white Reveal the Other button." />
 </Figure>
@@ -72,6 +78,8 @@ This project is a result of collaboration with [Philo Van Kemenade](https://phiv
 <Figure>
 	<Img src="./image/tf12.jpg" alt="The answer is revealed with the words: not quite. A third card, labelled the other's choice, appears almost on top of the visitor's own choice towards moving, away from the guess. A See their reasoning button and a small Skip link sit below." />
 </Figure>
+
+The final chapter consists of a single unfinished sentence: "For me, a tolerant future would be…"
 <Figure>
 	<Img src="./image/tf13.jpg" alt="Chapter 4: The Future and You. The intro text recalls the journey through past and present, self and other, and asks where the visitor will go from here. A white Continue button sits below, over the purple background with blurred card outlines." />
 </Figure>

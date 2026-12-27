@@ -1,10 +1,12 @@
 <script lang="ts">
-	let { children, end = false } = $props();
+	let { children, center = false, end = false } = $props();
 </script>
 
 <li
+	aria-hidden={center || undefined}
 	class={[
-		'block w-full lg:inline-block lg:w-3/10',
+		'w-full lg:w-3/10',
+		center ? 'hidden lg:flex lg:justify-center lg:self-center' : 'block lg:inline-block',
 		end && 'self-center py-2 text-left font-body text-body text-ink lg:py-0 lg:text-right'
 	]}
 >

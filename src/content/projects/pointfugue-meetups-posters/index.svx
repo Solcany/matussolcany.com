@@ -46,6 +46,8 @@ Pointfugue Meetups was a series of weekly coding meetups focused on making gener
 	</Figure>
 </Polyptych>
 
+I later extended the spirals from the posters to new powdery designs.
+
 <Figure>
 	<Img src="./image/u1.jpg" alt="a generative drawing of two intertwined spirals, one red and one blue, branching into coral-like tendrils on a dark background" />
 </Figure>

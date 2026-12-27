@@ -3,12 +3,16 @@
 	<head>
 		<meta charset="utf-8" />
 		<meta name="viewport" content="width=device-width, initial-scale=1" />
-		<meta name="color-scheme" content="light" />
+		<meta name="color-scheme" content="light dark" />
 		<link rel="icon" type="image/png" sizes="16x16" href="%sveltekit.assets%/favicon.png" />
 		<link rel="preload" href="%sveltekit.assets%/fonts/Satoshi-Regular.woff2" as="font" type="font/woff2" crossorigin />
 		<link rel="preload" href="%sveltekit.assets%/fonts/Author-Bold.woff2" as="font" type="font/woff2" crossorigin />
 		<script>
 			document.documentElement.classList.add('js');
+			const darkScheme = matchMedia('(prefers-color-scheme: dark)');
+			const applyScheme = () => document.documentElement.classList.toggle('dark', darkScheme.matches);
+			applyScheme();
+			darkScheme.addEventListener('change', applyScheme);
 			for (const type of ['load', 'loadedmetadata', 'error']) {
 				document.addEventListener(
 					type,

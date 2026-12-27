@@ -34,8 +34,8 @@
   --color-ink: #000;
   --color-paper: #e2e2e2; 
   --color-accent:  #285ff7; 
-  --color-muted: #5c5c5c;
-  --color-line: #979797;
+  --color-muted: #000;
+  --color-line: #757575;
   --color-frame: transparent;
   --color-highlight: #cdd9ff;
   --color-backdrop: #000;
@@ -51,18 +51,23 @@
 
   --leading-body: 1.15;
 
-  --shadow-image: 0 0 6px rgb(0 0 0 / 0.15);
+  --shadow-image: var(--image-shadow);
 }
 
-/* not using dark theme at the moment
+:root {
+  --logo-size: 72px;
+  --image-shadow: 0 0 6px rgb(0 0 0 / 0.25);
+}
+
 :root.dark {
-  --color-ink: #000;
-  --color-paper: #c2c2c2; 
+  --color-ink: #fff;
+  --color-paper: #0a0a10; 
   --color-accent: #285ff7;
-  --color-muted: #000;
-  --color-line: #c1c1c1;
-  --color-frame: #8D9091;
+  --color-muted: #fff;
+  --color-line: #767680;
+  --color-frame: #37373f;
   --color-highlight: #1c3a8f;
   --color-backdrop: #0b0b0e;
+
+  --image-shadow: 0 0 #000;
 }
-*/

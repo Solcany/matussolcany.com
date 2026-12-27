@@ -8,7 +8,7 @@ competencies:
   - interaction and graphic design
   - web development
 is_showcased: false 
-is_listed: true
+is_listed: false 
 showcase_column: 0
 showcase_column_position: 2
 description: Web adaption of the Whac A Mole game with procedural level generation

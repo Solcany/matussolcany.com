@@ -19,8 +19,8 @@ thumbnail_alt: a cloud of tiny generated photorealistic portraits connected with
 </script>
 
 <Figure>
-	<Video poster="./video/latent_walker.jpg" aria-label="a screen recording of first person walk through a generated gallery of synthetic portrait paintings">
-		<source src="./video/latent_walker.mp4" type="video/mp4" />
+	<Video aria-label="a screen recording of an interface where generated portraits are arranged into winding paths in a starry black space, with generate and combine buttons in the corner">
+		<source src="./video/latent_garden_demo_v1.mp4" type="video/mp4" />
 	</Video>
 </Figure>
 
@@ -28,13 +28,35 @@ thumbnail_alt: a cloud of tiny generated photorealistic portraits connected with
 
 Latent Garden was an artistic data exploration project. The goal of the project is to develop intuitive ways to navigate latent spaces in the context of generative neural networks. 
 
-This project is made possible with the generous support of [Creative Industries Fund NL](https://stimuleringsfonds.nl/en/).
+This project is made possible with the support of [Creative Industries Fund NL](https://stimuleringsfonds.nl/en/).
+
+## Dungeon GAN
+
+This projec started from the prior experiment where I trained an image generating model on images of video game dungeon layouts in an attempt to create a parametric versions of the dungeons/create new dungeon layouts for a video game, infintie dungeons, This lead to create an arrays/grid not common dungeons or how caves would be. The goal was to figure out if a GAN could create a latent space of dungeon layouts. More than viable layouts, this experiment result in more interesting visuals than actually viable dungeon layouts.
 
 <Figure>
-	<Video aria-label="a screen recording of an interface where generated portraits are arranged into winding paths in a starry black space, with generate and combine buttons in the corner">
-		<source src="./video/latent_garden_demo_v1.mp4" type="video/mp4" />
+	<Video aria-label="an animation of a black square with a grid of nine glitchy white tiles over fuzzy white clusters on black background">
+		<source src="./video/d1.mp4" type="video/mp4" />
+	</Video>
+  <Caption>Images of generated layouts</Caption>
+</Figure>
+
+<Figure>
+	<Video aria-label="an animation of a black square with a grid of glitchy white tiles changing in number and pattern over fuzzy white clusters on black background">
+		<source src="./video/d2.mp4" type="video/mp4" />
+	</Video>
+  <Caption> Images of suceeding training steps of Dungeon GAN </Caption>
+</Figure>
+
+<Figure>
+	<Video poster="./video/latent_walker.jpg" aria-label="a screen recording of first person walk through a generated gallery of synthetic portrait paintings">
+		<source src="./video/latent_walker.mp4" type="video/mp4" />
 	</Video>
 </Figure>
+
+
+
+
 
 <Figure>
 	<Video poster="./video/vectors_output.jpg" aria-label="a rotating 3d cloud of tiny painted portraits on black background">
@@ -62,14 +84,4 @@ This project is made possible with the generous support of [Creative Industries 
 	</Video>
 </Figure>
 
-<Figure>
-	<Video aria-label="an animation of a black square with a grid of nine glitchy white tiles over fuzzy white clusters on black background">
-		<source src="./video/d1.mp4" type="video/mp4" />
-	</Video>
-</Figure>
 
-<Figure>
-	<Video aria-label="an animation of a black square with a grid of glitchy white tiles changing in number and pattern over fuzzy white clusters on black background">
-		<source src="./video/d2.mp4" type="video/mp4" />
-	</Video>
-</Figure>
