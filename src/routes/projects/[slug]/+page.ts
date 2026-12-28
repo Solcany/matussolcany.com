@@ -13,6 +13,6 @@ export function load({ params }) {
 		project,
 		next: nextProject(project.slug),
 		title: project.title,
-		description: project.description
+		description: project.description ?? project.title
 	};
 }

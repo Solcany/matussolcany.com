@@ -1,7 +1,7 @@
 <script lang="ts">
-	let { children, align = 'center' }: { children?: import('svelte').Snippet; align?: 'center' | 'start' } = $props();
+	let { children } = $props();
 </script>
 
-<div class={['flex w-full outline-frame has-[>video]:bg-[#000] has-[>video]:outline [&>video]:outline-0 lg:[&>img]:w-[calc(50%-0.25rem)]', align === 'start' ? 'justify-start' : 'justify-center']}>
+<div class="flex w-full justify-center outline-frame has-[>video]:bg-[#000] has-[>video]:outline [&>video]:outline-0 lg:[&>img]:w-[calc(50%-0.25rem)]">
 	{@render children?.()}
 </div>

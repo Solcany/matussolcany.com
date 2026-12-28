@@ -11,7 +11,7 @@ is_showcased: true
 is_listed: true
 showcase_column: 1
 showcase_column_position: 0
-description: The presence and absence of historical data about Amsterdam, on a map
+description: The presence and absence of historical data about Amsterdam on a map
 thumbnail_alt: "A close-up map of central Amsterdam in pale beige with light-blue water, almost entirely covered by a grid of small blue squares. The darker the square, the more historical records it holds, with the darkest ones in the historic centre and along the waterfront. A row of word buttons at the top spells out the current view, and a timeline from 1500 to now runs along the bottom. Each square stands for an area of about 130 by 130 metres. Hovering over a square west of the centre outlines it in orange and shows a small label with its 246 features."
 ---
 

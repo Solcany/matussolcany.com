@@ -9,8 +9,8 @@ competencies:
   - creative coding
 is_showcased: true 
 is_listed: true
-showcase_column: 0
-showcase_column_position: 2 
+showcase_column: 1
+showcase_column_position: 1
 thumbnail_alt: "a close-up of a pointfugue poster, a dense whirlpool of tangled blue and red lines around a dark center with black squares and white bold typography reading: Meet on thursday, on black background"
 ---
 
@@ -39,10 +39,10 @@ Pointfugue Meetups was a series of weekly coding meetups focused on making gener
 </Polyptych>
 <Polyptych>
 	<Figure>
-		<Img src="./image/wip1a.png" alt="an early work in progress of the pointfugue whirlpool, white and grey wavy lines radiating from a large empty circle on dark grey background" />
+		<Img src="./image/wip1a.webp" alt="an early work in progress of the pointfugue whirlpool, white and grey wavy lines radiating from a large empty circle on dark grey background" />
 	</Figure>
 	<Figure>
-		<Img src="./image/wip1b.png" alt="a work in progress of the pointfugue whirlpool, tangled blue and red lines bursting from a dark center on black background" />
+		<Img src="./image/wip1b.webp" alt="a work in progress of the pointfugue whirlpool, tangled blue and red lines bursting from a dark center on black background" />
 	</Figure>
 </Polyptych>
 
@@ -72,9 +72,9 @@ I later extended the spirals from the posters to new powdery designs.
 		<Img src="./image/u2b.jpg" alt="a generative drawing of white fingerprint-like curved sheets arranged around a hollow vertical spine on black background" />
 	</Figure>
 	<Figure>
-		<Img src="./image/ga1.png" alt="a generative drawing of red and orange speckled curved sheets stacked into an oval form on black background" />
+		<Img src="./image/ga1.webp" alt="a generative drawing of red and orange speckled curved sheets stacked into an oval form on black background" />
 	</Figure>
 	<Figure>
-		<Img src="./image/ga2.png" alt="a generative drawing of red and orange dotted wavy lines layered into an oval form on black background" />
+		<Img src="./image/ga2.webp" alt="a generative drawing of red and orange dotted wavy lines layered into an oval form on black background" />
 	</Figure>
 </Polyptych>

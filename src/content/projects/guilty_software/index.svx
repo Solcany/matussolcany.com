@@ -39,23 +39,15 @@ Script by [Jorim Theuns](https://jtheuns.com/)
 </Figure>
 
 <Figure>
+	<Img src="./image/walkers.jpg" alt="a point-cloud style 3d rendering of several people walking, rendered in grey on the left and turning red on the right on solid black background" />
+</Figure>
+
+<Figure>
 	<Img src="./image/gs1.jpg" alt="a point-cloud style 3d rendering top-down view of a city's architecture, the rendering is overlayed with a grid made of grey lines and red and yellow squares on solid black background" />
 </Figure>
 
 <Figure>
-	<Img src="./image/u5.png" alt="a point-cloud style 3d rendering top-down view of a city district, the rendering is overlayed with a grid made of grey lines and scattered red and orange squares on solid black background" />
-</Figure>
-
-<Figure>
 	<Img src="./image/gs3.jpg" alt="a point-cloud style 3d rendering top-down view of a city's architecture, the rendering is overlayed with a grid made of grey lines, the center of the image is overlayd with a semi transparent red square on solid black background" />
-</Figure>
-
-<Figure>
-	<Img src="./image/u4.jpg" alt="a point-cloud style 3d rendering top-down view of a neighbourhood with rows of houses, the center of the image is overlayed with a semi transparent red square framed by thin grey lines on solid black background" />
-</Figure>
-
-<Figure>
-	<Img src="./image/gs4.jpg" alt="a point-cloud style 3d rendering of person crossing a red line cutting through the middle of the rendering. There's a point-cloud style dutch house behind the person on solid black background" />
 </Figure>
 
 <Figure>
@@ -66,6 +58,4 @@ Script by [Jorim Theuns](https://jtheuns.com/)
 	</Pillarbox>
 </Figure>
 
-<Figure>
-	<Img src="./image/walkers.jpeg" alt="a point-cloud style 3d rendering of several people walking, rendered in grey on the left and turning red on the right on solid black background" />
-</Figure>
+

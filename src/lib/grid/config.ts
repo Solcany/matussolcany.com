@@ -80,7 +80,7 @@ export const FRAME_TOLERANCE = 2;
 // Longest time step simulated at once, so pauses don't cause jumps.
 export const MAX_DELTA = 1 / 20;
 // Seconds the grid waits after loading before the first trigger.
-export const START_DELAY = 2;
+export const START_DELAY = 1.25;
 // Overall animation speed (1 is normal).
 export const SPEED = 0.8;
 // Canvas resolution multiplier, for smoother lines.

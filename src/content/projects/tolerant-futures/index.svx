@@ -42,12 +42,12 @@ The experience opens with the visitor's own life. Home, age and outlook on time 
 <Figure>
 	<Img src="./image/tf4.jpg" alt="The same question, now with the Your home card placed on the yellow side of the band, close to far. The card has taken on the colours of the spot beneath it, and a white Confirm button appears below." />
 </Figure>
-<Figure>
-	<Img src="./image/tf5.jpg" alt="Chapter 2: The Past and the Present. The intro text explains that people use the Iron Age and Roman past to express their views on today's social and political problems, and that in this chapter past and present concepts are paired on spectra reflecting the qualities they are thought to share. A white Continue button sits below, over the purple background with blurred card outlines." />
-</Figure>
 
 The second chapter moves from the personal to the historical. Cards are drawn from a larger set. They range from ancient history to present-day politics. They often come in related pairs, the Berlin Wall, for example, is followed by Hadrian's Wall. The cards show how the ancient past is used to speak about the present.
 
+<Figure>
+	<Img src="./image/tf5.jpg" alt="Chapter 2: The Past and the Present. The intro text explains that people use the Iron Age and Roman past to express their views on today's social and political problems, and that in this chapter past and present concepts are paired on spectra reflecting the qualities they are thought to share. A white Continue button sits below, over the purple background with blurred card outlines." />
+</Figure>
 <Figure>
 	<Img src="./image/tf6.jpg" alt="A question asks where to place the Berlin Wall on this spectrum. A wide blurred band runs from light blue, labelled benevolent, to pink, labelled malevolent. A dark card reading the Berlin Wall waits below it." />
 </Figure>

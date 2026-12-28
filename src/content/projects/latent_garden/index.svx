@@ -10,7 +10,7 @@ is_showcased: true
 is_listed: true
 showcase_column: 0
 showcase_column_position: 0
-description: Exploring the imagination space of image-generating neural networks
+description: Maps and walks through the latent space of generative networks
 thumbnail_alt: "Generated portraits of people who do not exist, strung along winding paths that branch out from a dense centre like the arms of a starfish. Dashed green arrows run along each path from one portrait to the next, on a black background scattered with small white dots like stars."
 ---
 
@@ -35,7 +35,7 @@ The project ran from November 2021 to March 2023 and was made possible with the 
 The project grew out of an earlier experiment with a generative adversarial network (GAN) trained on layouts of video game dungeons. To see if the GAN could produce some degree of  level design. The results were not useful for game design, however the latent space of this GAN was. Walking through the space, one layout changes into another, the walk became a level of its own sort.
 
 <Figure>
-	<Img src="./image/train-grid.png" alt="A grid of eight black and white video game dungeon layouts from the training set, on a black background. They range from dense mazes of small rooms to open, blobby caves, diagonal corridors, symmetric halls and scattered fragments." />
+	<Img src="./image/train-grid.webp" alt="A grid of eight black and white video game dungeon layouts from the training set, on a black background. They range from dense mazes of small rooms to open, blobby caves, diagonal corridors, symmetric halls and scattered fragments." />
 	<Caption>A sample of Dungeon GAN's training set</Caption>
 </Figure>
 
@@ -55,7 +55,10 @@ The project grew out of an earlier experiment with a generative adversarial netw
 
 ## Latent Garden
 
-The walk through the dungeons had no map. There was no way to tell where a path would lead. The next step was to draw one. At first it was only points, each marking a position where an image could be generated. Then the points were replaced with images, this time from a network trained on painted portraits. The portraits were arranged in two ways. One map placed them by their position in the latent space, the other by how similar they looked. The two maps did not match. Neighbours in the latent space could look nothing alike. Part of the mismatch may come from the maps themselves. To draw the latent space in 3D, its many dimensions were reduced to three with UMAP. UMAP keeps some neighbourhoods together, but stretches and squeezes the distances between them. Points that sit side by side on the map are not always close in the latent space.
+The latent walk through the dungeons had no map. There was no way to tell where a path would lead. The next step was to draw one. At first it was only points, each marking a position where an image could be generated. Then from the points the GAN generated images, I used existing GAN model trained on portraits. 
+
+To see if this map would reveal any useful relationships they were arranged in two ways. 
+One map placed them by their position in the latent space, the other by how similar they looked. The two maps did not match. Neighbours in the latent space could look nothing alike. Part of the mismatch may come from the maps themselves. To draw the latent space in 3D, its many dimensions were reduced to three with UMAP. UMAP tries to keep the high dimensional neighbourhoods together, but stretches and squeezes the distances between them. Points that sit side by side on the map are not always close in the latent space.
 
 <Figure>
 	<Video aria-label="A round cloud of thousands of tiny white points slowly rotating on a black background, denser towards the middle. Each point is a position in the latent space where an image could be generated.">
@@ -78,7 +81,7 @@ The walk through the dungeons had no map. There was no way to tell where a path 
 	<Caption>Arranged by visual similarity</Caption>
 </Figure>
 
-The next prototypes were explored in first person. In the gallery, each room held a sample of the latent space, and the building grew as more images were generated. Portraits became harder to recognise further from the centre. Over time, the changing architecture became more interesting than the images themselves.
+The next prototypes explored the latent space in first person. In the gallery, each room held a sample of the latent space, and the building grew as more images were generated. Over time, the changing architecture became more interesting than the images themselves.
 
 <Figure>
 	<Video poster="./video/latent_walker.jpg" aria-label="A first-person walk through the gallery prototype. Huge generated portraits fill the walls, close enough to show the painted texture of the faces, while grey walls slide past against an olive green background with scattered white dots.">
@@ -98,7 +101,7 @@ The next prototypes were explored in first person. In the gallery, each room hel
 	</Video>
 </Figure>
 
-The last prototype was the closest to a tool. It started from a sample of portraits and generated new ones in between, forming winding paths through the space.
+The last prototype was the closest to a tool. It started from a sample of portraits and generated new ones in between, forming paths through the space.
 
 <Figure>
 	<Video aria-label="A screen recording of the last prototype. Small painted portraits hang in a black space scattered with white dots like stars, lined up in winding paths. The view moves along one of the paths as new portraits appear in between, each a little different from its neighbour, and one is outlined in red. Generate and Combine buttons sit in the bottom left corner.">

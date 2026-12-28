@@ -1,5 +1,6 @@
 ---
 title: 404, no such page
+description: This page does not exist
 ---
 
 <script>
